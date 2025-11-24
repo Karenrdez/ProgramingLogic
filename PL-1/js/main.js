@@ -9,10 +9,17 @@ let numeros = [numero1, numero2, numero3];
 if (numero1 === numero2 && numero2 === numero3) {
     console.log("Los números son iguales:", numeros);
 } else {
-    // Ordeno de menor a mayor
+    // Orden de menor a mayor
     let menorAMayor = [...numeros].sort(function(a, b) {
         return a - b; /*Orden ascendente*/
     });
-
-
-
+let menorAMayor = [...numeros].sort(function(a, b) {
+        return a - b; /*esto ordena correctamente de menor a mayor*/
+    });
+console.log("De menor a mayor:", menorAMayor);
+    /*Orden de mayor a menor*/
+    let mayorAMenor = [...numeros].sort(function(a, b) {
+        return b - a; /*menor a mayor*/
+    });
+    console.log("De menor a mayor:", menorAMayor);
+}
